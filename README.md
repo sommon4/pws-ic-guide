@@ -9,9 +9,14 @@ Open index.html in a modern browser, or serve the repository root with GitHub Pa
 - [Mechanism](https://sommon4.github.io/pws-ic-guide/#mechanism)
 - [Family inheritance](https://sommon4.github.io/pws-ic-guide/#inheritance)
 - [Recurrence risk](https://sommon4.github.io/pws-ic-guide/#risk)
-- [MLPA coverage](https://sommon4.github.io/pws-ic-guide/#coverage)
-
+- [MS-MLPA controls, probe map and coverage](https://sommon4.github.io/pws-ic-guide/#coverage)
 - [MS-MLPA results and follow-up](https://sommon4.github.io/pws-ic-guide/#results)
+
+## Documented controls
+
+The controls view pairs the current [ME028-D1 positive sample descriptions](https://www.mrcholland.com/product/ME028/) with expected ratios from the [archived D1-03 control table, page 5](https://www.mrcholland.com/products/35703/Product%20description%20ME028-D1%20Prader-Willi-Angelman-v03.pdf#page=5). The diagram uses copy counts derived from the listed CNVs. The expected control ratios are sample-level summaries. There are no reconstructed individual measurements. Use current D1-06 instructions for interpretation.
+
+Coriell family 1618 includes NA13554 (unaffected father) and NA13556 (affected daughter). NA20408 is a separate PWS UPD control. Sources in the app link to Coriell and both manufacturer document versions.
 
 ## Scope
 

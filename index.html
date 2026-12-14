@@ -304,6 +304,126 @@ aside .originBox:last-child{margin-bottom:20px}
  .hero .kicker{letter-spacing:.9px}
 }
 @media(min-width:831px) and (max-width:1020px){nav a{font-size:13px;gap:4px}}
+/* ME028-D1 control comparison */
+body:has(#compare) .hero{padding:19px 0 9px}
+body:has(#compare) .hero h1{font-size:clamp(30px,3.2vw,42px);margin:5px 0}
+body:has(#compare) .hero p{display:none}
+body:has(#compare) #strand{width:23%;right:0}
+body:has(#compare) nav{margin-bottom:17px}
+.coverSummary{display:grid;grid-template-columns:1fr auto auto;gap:22px;align-items:center;background:#123f40;color:white;padding:17px 24px;border-radius:15px;font-size:14px;line-height:1.5}
+.coverSummary b{display:block;font-size:16px;letter-spacing:-.2px}
+.coverSummary .references{color:#c8f4e5}
+.coverSummary .references:hover{color:#123f40}
+.coverSummary div+div{border-left:1px solid #ffffff47;padding-left:23px}
+.coverSummary strong{font:26px var(--serif);color:#dcfff1}
+.coverSummary small{display:block;font-size:12px;color:#d6eee5}
+.caseLinks{display:flex;gap:15px;flex-wrap:wrap;margin:8px 0}
+.caseLinks button{font-size:13px;color:var(--teal);font-weight:550;padding:9px 3px;gap:6px}
+.caseLinks button:after{content:'↓';font-size:15px}
+.board{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(345px,1fr);gap:18px;align-items:stretch}
+.casePanel{background:white;border:1px solid var(--line);border-radius:19px;padding:24px}
+.caseHead h2{font-size:29px;margin:7px 0 5px}
+.caseHead p{font-size:14px;color:var(--muted)}
+.traceGrid{margin:19px 0 11px}
+.readrow{display:grid;grid-template-columns:106px repeat(8,minmax(0,1fr));width:100%;align-items:center;text-align:center;gap:5px;padding:6px 8px;font-size:13px;font-weight:600;border:1.5px solid transparent}
+.readrow>span:first-child{text-align:left}
+.regions,.sizes{color:var(--muted);padding-top:0;padding-bottom:4px;font-size:12px}
+.regions span:nth-child(2),.regions span:nth-child(3){grid-column:span 2;background:#efe9fa;color:#6b4191;padding:5px 0;border-radius:6px}
+.regions span:nth-child(3){grid-column:span 6;background:#e0f3ec;color:#0a655c}
+.samplePick{border-radius:10px;margin-top:4px}
+.samplePick[aria-pressed=true]{border-color:#187766;background:#f1faf6;box-shadow:0 1px 3px #083e3010}
+.samplePick:hover{background:#f4f8f7}
+.who{font-size:14px;color:var(--ink)}
+.who small{display:block;font-size:11.5px;font-weight:450;margin-top:4px;letter-spacing:.15px;color:var(--muted)}
+.cn{display:flex;align-items:center;justify-content:center;gap:3px;border-radius:5px;height:37px;background:#e4f1ee;color:#176b61}
+.cn i{display:inline-block;width:5px;height:19px;border-radius:3px;background:currentColor}
+.cn b{font-size:12px;margin-left:4px}
+.cn1{color:#ae4035;background:#ffebe5}
+.cn1 i:nth-child(2){background:none;border:1px dashed currentColor}
+.keys{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted)}
+.keys span:last-child{margin-left:auto}
+.keys i{display:inline-block;background:var(--teal);width:9px;height:9px;border-radius:2px;margin-right:5px}
+.keys i.one{background:#ba4c3f}
+.readouts{display:grid;grid-template-columns:1.3fr repeat(3,1fr);text-align:center;padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}
+.readouts>div{display:grid;gap:5px;padding:8px 5px;grid-template-rows:20px 21px 21px;border-radius:8px}
+.readouts .selected{color:#0d6257;background:#eaf6f2}
+.readouts b{font-size:13px}
+.readouts span{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.readouts small{grid-row:2;text-align:left;font-size:13px;align-self:center}
+.readouts small+small{grid-row:3}
+.board aside{padding:24px}
+.board aside h2{margin:9px 0 0}
+.phenotype{font-size:15px;color:#2c6156}
+.alleles{background:#ffffffde;padding:15px 13px;border-radius:12px;font-size:13px;margin:16px 0}
+.alleles b{display:block;margin-bottom:6px}
+.alleles small{font-size:12px;color:var(--muted)}
+.alleles .origin{gap:4px}
+.alleles .origin>span:first-child{min-width:64px}
+.alleles .origin .status{width:110px}
+.alleles .gene i{width:11px;height:11px}
+.board aside p{font-size:15px;margin:7px 0 13px;line-height:1.48}
+.caseInfo{width:100%}
+.interpret{display:flex;gap:15px;align-items:center;background:#fff;border-radius:14px;border:1px solid var(--line);padding:18px 24px;margin:16px 0 26px}
+.interpret div{text-align:center;color:var(--muted);font-size:12px;min-width:65px;font-weight:650}
+.interpret span{display:block;font:32px var(--serif);color:#664392}
+.interpret div:nth-of-type(2) span{color:#08685e}
+.interpret div:last-of-type span{color:#a63e35}
+.interpret>b{font-size:19px;color:var(--muted)}
+.interpret p{font-size:14px;padding-left:23px;margin-left:10px;border-left:1px solid var(--line)}
+.flowhead,.flowend{border-radius:9px;padding:16px;margin:18px auto 0;background:#ebf4f1;font-size:15px}
+.flowhead{text-align:center;font-weight:650;color:#165b51}
+.flowfork{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:0 18px}
+.flowfork article:before{content:'↓';color:var(--teal);display:block;font-size:26px}
+.flowfork h3{font-size:16px;margin:8px 0}
+.flowfork p,.flowend p{font-size:14px;color:var(--muted)}
+.flowend{margin:17px 0;background:#f3f6f6}
+#compare,#windows,#coordinates,#follow{scroll-margin-top:15px}
+.stageCaption{margin:26px 0 12px}
+.scale .interspace{position:absolute;top:-8px;height:22px;background:#fbe1d844;border-block:1px dashed var(--coral)}
+.scale .interspace:after{position:absolute;content:'';background:#fae3d5;inset:0;opacity:.72}
+.scale .target{z-index:1}
+#refs li:target{background:#eff8f4}
+#refs li.flash{background:#eff8f4;box-shadow:0 0 0 5px #eff8f4;border-radius:3px}
+@media(max-width:1040px){
+ .board{grid-template-columns:minmax(0,1.6fr) minmax(310px,1fr)}
+ .casePanel,.board aside{padding:18px}
+ .readrow{grid-template-columns:83px repeat(8,minmax(0,1fr));gap:3px;padding-inline:4px}
+ .cn b{display:none}.keys{font-size:11px}
+ .coverSummary{padding:15px;gap:15px}.coverSummary div+div{padding-left:15px}
+ .coverSummary strong{font-size:22px}.caseHead h2{font-size:26px}
+}
+@media(max-width:820px){
+ .board{display:block}.board aside{margin:14px 0}
+ .coverSummary{grid-template-columns:1fr 1fr}
+ .coverSummary div:first-child{grid-column:span 2}
+ .coverSummary div:nth-child(2){border:0;padding:0}
+ .interpret{flex-wrap:wrap;justify-content:center}
+ .interpret p{border:none;padding:0;margin:0}
+ .caseLinks{gap:6px 13px}
+}
+@media(max-width:600px){
+ .casePanel,.board aside{padding:15px}.casePanel{border-radius:14px}
+ .caseHead h2{font-size:24px}.caseHead p{font-size:13px}
+ .coverSummary{font-size:13px;gap:10px;padding:14px}
+ .coverSummary b{font-size:15px;margin-bottom:5px}
+ .coverSummary small{font-size:11px}.coverSummary strong{font-size:20px}
+ .caseLinks{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;margin:8px 0}
+ .caseLinks button{font-size:12px;text-align:left;justify-content:space-between;padding:7px 1px}
+ .readrow{grid-template-columns:72px repeat(8,minmax(0,1fr));gap:2px;padding-inline:2px}
+ .regions,.sizes{font-size:10px}.regions span:nth-child(2){font-size:9px}
+ .who{font-size:11px}.who small{font-size:10px}.cn i{width:4px;height:16px}
+ .keys{flex-wrap:wrap;gap:4px 16px}.keys span:last-child{width:100%}
+ .readouts b,.readouts small{font-size:11px}.readouts span{font-size:13px}.readouts>div{padding:4px 1px}
+ .readouts{grid-template-columns:1.25fr 1fr 1fr 1.1fr}.interpret{padding:15px;gap:10px}
+ .flowfork{display:block;padding:0}.flowhead,.flowend{padding:13px;font-size:14px}
+ .alleles .origin .status{width:99px}
+ body:has(#compare) .hero h1{font-size:26px}
+}
+@media print{
+ .coverSummary,.board,.interpret,.flowfork,.casePanel,.caseInfo{break-inside:avoid}
+ .caseLinks{display:none}.readrow.samplePick{display:grid!important}
+ .board{display:block}.board aside{margin-top:12px}.readrow{grid-template-columns:95px repeat(8,1fr)}
+}
 </style>
 </head>
 <body>
@@ -316,7 +436,7 @@ aside .originBox:last-child{margin-bottom:20px}
 <svg id="strand" viewBox="0 0 390 208" aria-hidden="true"></svg>
 <div class="kicker">Prader–Willi syndrome · Clinical genetics</div>
 <h1>Imprinting centre deletions in PWS</h1>
-<p>Parent-of-origin effects, recurrence counselling and MS-MLPA interpretation.</p>
+<p>Parent-of-origin effects, recurrence counselling and <a href="#coverage">ME028-D1 reference samples</a>.</p>
 </div>
 <nav aria-label="Guide sections">
 <a href="#mechanism"><i data-i="dna"></i>Mechanism</a>
@@ -337,8 +457,9 @@ aside .originBox:last-child{margin-bottom:20px}
 <li><a href="https://doi.org/10.3389/fgene.2021.630650">Transmission of a novel imprinting center deletion through three generations.</a> Frontiers in Genetics, 2021. Family case report with a larger deletion involving several genes.</li>
 <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6465664/">Analysis of the Prader–Willi syndrome imprinting center using droplet digital PCR and whole-exome sequencing.</a> Molecular Genetics &amp; Genomic Medicine, 2019. PWS critical interval and targeted dosage analysis.</li>
 <li><a href="https://www.mrcholland.com/product/ME028/">MRC Holland. ME028 Prader-Willi/Angelman, version D1.</a> Specifications, theoretical result patterns and listed Coriell positive samples. Check regional regulatory status and applicable documentation.</li>
-<li><a href="https://www.mrcholland.com/products/36921/Probe%20sequences%20ME028%20D1-V04.xlsx">MRC Holland. Probe sequences ME028 D1-V04 (XLSX).</a> Sheet1, notes in rows 4–11, probe data in rows 36–44. Partial targets only, hg18 / Build 36. All inter-window base counts are calculated in this guide.</li></ol>
-<p class="sub">Evidence checked 14 December 2026. This independent educational guide uses schematic examples and contains no patient records.</p>
+<li><a href="https://www.mrcholland.com/products/36921/Probe%20sequences%20ME028%20D1-V04.xlsx">MRC Holland. Probe sequences ME028 D1-V04 (XLSX).</a> Sheet1, notes in rows 4–11, probe data in rows 36–44. Partial targets only, hg18 / Build 36. All inter-window base counts are calculated in this guide.</li><li><a href="https://www.mrcholland.com/products/35703/Product%20description%20ME028-D1%20Prader-Willi-Angelman-v03.pdf#page=5">MRC Holland. ME028-D1, archived D1-03, 21 December 2022.</a> Page 5 lists the expected FR and methylation for Coriell controls. Page 7 explains the limitations of targeted detection. Use the current IFU for laboratory interpretation.</li>
+<li>Coriell Institute. <a href="https://catalog.coriell.org/0/Sections/BrowseCatalog/DiseaseDetail.aspx?PgId=403&amp;coll=&amp;omim=PWS26400">Family 1618</a> and DNA records for the <a href="https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Product=DNA&amp;Ref=NA13554">father, NA13554</a>, and the <a href="https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Product=DNA&amp;Ref=NA13556">proband’s sister, NA13556</a>. These are lymphoblastoid cell line reference materials.</li></ol>
+<p class="sub">Evidence checked 14 December 2026. Independent clinical education. This guide uses public reference materials and illustrative examples.</p>
 </dialog>
 <dialog id="large" aria-labelledby="lt"><div class="row"><h2 id="lt">Chromosome 15 pair</h2><button class="square" aria-label="Close expanded diagram" data-close><i data-i="x"></i></button></div><div id="enlarged"></div></dialog>
 <script>
@@ -379,7 +500,7 @@ function helix(){
 helix();
 const sections=['mechanism','inheritance','risk','coverage','results'];
 const state={mechanism:1,inheritance:0,risk:0,coverage:4,results:1};
-const cite=nums=>'<button class="references" data-source aria-label="See references '+nums+'">['+nums+']</button>';
+const cite=nums=>'<button class="references" data-source="'+nums+'" aria-label="See references '+nums+'">['+nums+']</button>';
 const extra=(title,copy)=>'<details><summary>'+icon('info')+title+'</summary>'+copy+'</details>';
 const choices=(items,k,label)=>'<div class="select" role="group" aria-label="'+label+'">'+items.map((s,i)=>'<button data-choice="'+i+'" aria-pressed="'+(i===k)+'">'+s+'</button>').join('')+'</div>';
 function aside(title,copy,next,label,tag='Key takeaway'){
@@ -451,7 +572,7 @@ function inheritance(k){
  let side=aside(k?'A silent transmission':'Why a generation can be skipped',k?'<p>A daughter who inherits the deletion from her mother can be an unaffected carrier. If she passes it on, it is again on the child’s maternal copy.</p><p>A son who inherits it can later pass it on as a father. That is when a child could develop PWS. '+cite('1, 4')+'</p>':'<p>The father inherited the deletion from his mother. His own paternal copy works, so he does not have PWS.</p><p>When he passes the same deletion to a child, it is now on the child’s <b>paternal copy</b>. The child lacks an active set of PWS genes. '+cite('1, 4')+'</p>','risk','Compare recurrence risks');
  return ['<h2>Follow the same deletion</h2>'+choices(['Carrier father','Carrier mother'],k,'Transmitting parent in generation II')+tree+'<p class="footnote">Illustrative lineage. One non-mosaic carrier and an unaffected non-carrier partner. Either outcome can occur in a child of either sex.</p>',
  side.replace('<a class="next"', '<div class="originBox"><b>Parent of origin changes with transmission</b><p>'+ (k?'The deleted DNA passes from a maternal copy to another maternal copy. A carrier son could subsequently transmit it as a paternal deletion.':'The same segment that was missing from the father’s maternal copy is now missing from the child’s paternal copy. The DNA deletion persists when imprints reset.')+'</p></div><a class="next"'),
- feature('Published pedigree · 2021','Three generations with an approximately 550 kb deletion',articles([['I · Paternal grandmother','Unaffected. The deletion was on the maternally derived chromosome.'],['II · Father','Unaffected. MS-MLPA showed reduced dosage and hypomethylation at the deleted <i>SNRPN</i> sites.'],['III · Proband','PWS. With paternal transmission, the remaining maternal <i>SNRPN</i> targets were methylated.']])+'<p class="footnote">The authors used ME028-B2. This larger deletion also involved <i>SNORD116</i>. It illustrates parent-of-origin effects and cannot estimate D1 sensitivity for small IC deletions. '+cite('4')+'</p>')+extra('How does the imprint change between generations?','<p>During egg and sperm formation, imprinting marks normally reset according to the transmitting parent. A physical deletion remains in the DNA. Without the PWS-IC, the chromosome cannot reliably establish or maintain the paternal pattern of activity. A child of either sex can be affected. '+cite('1, 5')+'</p><p>The illustration assumes an isolated pathogenic PWS-IC deletion in a non-mosaic carrier, with an unaffected non-carrier partner. Larger deletions can involve other genes and need separate interpretation.</p>')];
+ '<div class="interpret"><div><span>II</span>NA13554</div><b>→</b><div><span>III</span>NA13556</div><p><b>Compare a documented father and daughter.</b> Coriell family 1618 illustrates a change of parental origin across generations. <a href="#coverage">See the manufacturer’s MS-MLPA controls</a> '+cite('6, 8, 9')+'</p></div>'+feature('Published pedigree · 2021','Three generations with an approximately 550 kb deletion',articles([['I · Paternal grandmother','Unaffected. The deletion was on the maternally derived chromosome.'],['II · Father','Unaffected. MS-MLPA showed reduced dosage and hypomethylation at the deleted <i>SNRPN</i> sites.'],['III · Proband','PWS. With paternal transmission, the remaining maternal <i>SNRPN</i> targets were methylated.']])+'<p class="footnote">The authors used ME028-B2. This larger deletion also involved <i>SNORD116</i>. It illustrates parent-of-origin effects and cannot estimate D1 sensitivity for small IC deletions. '+cite('4')+'</p>')+extra('How does the imprint change between generations?','<p>During egg and sperm formation, imprinting marks normally reset according to the transmitting parent. A physical deletion remains in the DNA. Without the PWS-IC, the chromosome cannot reliably establish or maintain the paternal pattern of activity. A child of either sex can be affected. '+cite('1, 5')+'</p><p>The illustration assumes an isolated pathogenic PWS-IC deletion in a non-mosaic carrier, with an unaffected non-carrier partner. Larger deletions can involve other genes and need separate interpretation.</p>')];
 }
 function risk(k){
  const old=riskOptions(k);
@@ -565,25 +686,89 @@ const sourceLink=(href,label)=>'<a href="'+href+'" target="_blank" rel="noopener
 function atlas(k){
  const p=core[k],next=data[k+3];
  let width=core[5].end-core[0].start+1;
- let graph='<div class="scale" aria-label="Partial targets on a linear hg18 axis">'+core.map((q,i)=>{
+ const between=k<5?'<span class="interspace" style="left:'+((p.end-core[0].start+1)*100/width)+'%;width:'+(gap(p,next)*100/width)+'%"></span>':'';
+ let graph='<div class="scale" aria-label="Partial targets on a linear hg18 axis">'+between+core.map((q,i)=>{
  const mid=(q.start-core[0].start+20)*100/width;
  return '<span class="target '+(i===k?'chosen':'')+'" style="left:'+mid+'%;width:'+4000/width+'%"><b style="top:'+(i===1?'39px':'-32px')+'">'+q.nt+'</b></span>';
  }).join('')+'</div>';
  let details='<div class="probeDetail"><div class="row"><h3>'+p.id+'</h3><span class="tag">'+p.nt+' nt · HhaI+</span></div><div class="coord">chr15:'+bounds(p)+'</div><div class="footnote">NM_003097.6 · '+p.site+'<br>IFU distance to '+next.nt+' nt probe · '+p.kb+' kb</div><p class="footnote">'+p.note+'</p></div>';
- return '<h2>PWS-IC probe map</h2><p class="intro">MRC Holland ME028-D1 · MS-MLPA · <i>SNRPN</i> / SNURF:TSS-DMR</p><div class="labPlot"><div class="mini"><b>chr15 · hg18 / Build 36</b><span>'+fmt(width)+' bp span</span></div>'+graph+'<div class="mini bounds"><span>'+fmt(core[0].start)+'</span><span>'+fmt(core[5].end)+'</span></div></div><p class="footnote">Linear scale. The bars show the six published 40 bp partial target windows. Labels give fragment lengths in nt. Select a probe to inspect it. '+cite('3, 7')+'</p>'+choices(core.map(q=>q.nt),k,'Select fragment length in nt')+details;
+ return '<h2>PWS-IC probe map</h2><p class="intro">MRC Holland ME028-D1 · MS-MLPA · <i>SNRPN</i> / SNURF:TSS-DMR</p><div class="labPlot"><div class="mini"><b>chr15 · hg18 / Build 36</b><span>'+fmt(width)+' bp span</span></div>'+graph+'<div class="mini bounds"><span>'+fmt(core[0].start)+'</span><span>'+fmt(core[5].end)+'</span></div></div><p class="footnote">Linear scale · 40 bp partial targets. Select a fragment length (nt) to highlight the interval to the next window. The 294 nt flank lies outside this view. '+cite('3, 7')+'</p>'+choices(core.map(q=>q.nt),k,'Select fragment length in nt')+details;
 }
 function coverage(k){
  const p=core[k],q=data[k+3],d=gap(p,q);
  let box='<div class="originBox"><div class="bigNumber">'+fmt(d)+' bp</div><b>Between the '+p.nt+' and '+q.nt+' nt windows</b><div class="gapline"><i></i><span></span><i></i></div><p>chr15:'+fmt(p.end+1)+'–'+fmt(q.start-1)+' (hg18)</p></div>';
  let detail='<p>'+ (k===5?'This interval extends to the downstream exon 3 probe, outside the six-probe cluster.':k===4?'This is the largest interval between consecutive published windows in the six-probe cluster.':'This count excludes the two published partial target windows.')+'</p><p><b>Can a deletion here escape detection?</b> Possibly, if it spares the complete probe targets. The workbook gives partial sequences. This count cannot establish a blind spot or a minimum detectable deletion size. '+cite('7')+'</p>';
  return [atlas(k),aside('What lies between probes?',box+detail,'results','Interpret MS-MLPA patterns','Calculated interval'),
- sampleMatrix()+probeTable()+sensitivity()+coverageNotes()];
+ '<div id="follow">'+pathway()+'</div>'+sensitivity()+'<div id="coordinates">'+probeTable()+'</div>'+coverageNotes()];
 }
-function sampleMatrix(){
- const names=['NA13554','NA13556','NA20408'];
- const lines=names.map((n,i)=>'<div class="matrixRow"><b>'+n+'<small>'+['Maternal · unaffected','Paternal · PWS','UPD · PWS'][i]+'</small></b>'+data.slice(0,8).map((p,j)=>'<span class="'+(i<2&&j<6?'removed':'kept')+'">'+(i<2&&j<6?'1':'2')+'</span>').join('')+'</div>');
- return feature('MRC Holland · listed positive samples','Same dosage pattern, different clinical outcomes',
- '<p class="intro">Numbers indicate expected copies at each fragment, derived from the manufacturer’s descriptions. MRC Holland does not report individual peak ratios here. '+cite('6')+'</p><div class="matrix"><div class="matrixRow top"><b>Region</b><strong>AS-SRO</strong><strong>PWS-SRO</strong></div><div class="matrixRow"><b>Fragment (nt)</b>'+data.slice(0,8).map(q=>'<b>'+q.nt+'</b>').join('')+'</div>'+lines+'</div><p class="intro"><b>Six affected probes ≠ six PWS-SRO probes.</b> In both deletion samples, the two upstream AS-SRO targets and four of the six PWS-SRO targets are affected. The 333 and 443 nt probes are outside the manufacturer’s list of losses. A rule requiring loss of all six PWS-SRO probes would miss this pattern.</p><p class="footnote">'+sourceLink(makerURL+'#positive-samples','MRC Holland positive samples')+' · The intervals and breakpoints of these samples cannot be reconstructed from the listed calls alone.</p>');
+// The CNV lists are from MRC Holland. The archived D1-03 table reports
+// expected sample-level values. Do not turn them into per-probe observations.
+const controlURL='https://www.mrcholland.com/products/35703/Product%20description%20ME028-D1%20Prader-Willi-Angelman-v03.pdf';
+const study=[
+ {who:'Father',id:'NA13554',label:'Unaffected carrier',loss:'maternal',fr:'0.50',mr:'&lt;0.05',a:2,b:0,
+ title:'The paternal allele is intact',message:'The deletion sits on his maternally derived chromosome. The remaining paternal target is unmethylated. His paternal gene cluster remains active.',
+ counselling:'For a confirmed non-mosaic carrier father, each pregnancy has a 50% chance of PWS. Either sex can inherit the deletion.',link:'risk',cta:'Review sibling risk'},
+ {who:'Daughter',id:'NA13556',label:'Prader–Willi syndrome',loss:'paternal',fr:'0.50',mr:'≥0.85',a:1,b:2,
+ title:'Only the maternal target remains',message:'The deletion passed through sperm, so it is on her paternal chromosome. At the deleted sites, only her methylated maternal copy contributes signal.',
+ counselling:'The same six dosage losses occur in father and daughter. Her father has an active paternal allele. She lacks that source of expression.',link:'inheritance',cta:'Trace the inheritance'},
+ {who:'UPD control',id:'NA20408',label:'PWS · separate control',loss:'none',fr:'1.00',mr:'≥0.85',a:1,b:1,
+ title:'Two copies, both methylated',message:'Maternal UPD 15 is known for this control. In a new case, normal dosage with this methylation pattern can also reflect an imprinting defect.',
+ counselling:'Establish parental origin with appropriate family studies. If inheritance is biparental, review IC coverage before concluding epimutation.',link:'results',cta:'See the diagnostic pathway'}
+];
+let selection=1;
+const deletionFragments=new Set([256,391,250,178,190,142]);
+function compareRows(){
+ const names=data.slice(0,8);
+ const titles='<div class="readrow regions"><span>Target region</span><span>AS-SRO</span><span>PWS-SRO</span></div><div class="readrow sizes"><span>Fragment · nt</span>'+names.map(p=>'<span>'+p.nt+'</span>').join('')+'</div>';
+ const values=study.map((c,i)=>{
+   const cells=names.map(p=>{
+     const loss=i<2&&deletionFragments.has(p.nt);
+     return '<span class="cn '+(loss?'cn1':'cn2')+'"><i></i><i></i><b>'+(loss?'1':'2')+'</b></span>';
+   }).join('');
+   const alt=i<2?'One copy at 256, 391, 250, 178, 190 and 142 nt. Two copies at 333 and 443 nt.':'Two copies at all eight fragments.';
+   return '<button class="readrow samplePick" data-person="'+i+'" aria-pressed="'+(i===selection)+'" aria-label="'+c.who+' '+c.id+'. '+alt+'"><span class="who">'+c.who+'<small>'+c.id+'</small></span>'+cells+'</button>';
+ }).join('');
+ return '<div class="traceGrid" role="group" aria-label="Select a reference sample">'+titles+values+'</div>';
+}
+function refPanel(){
+ const c=study[selection];
+ return '<div class="caseHead"><div class="kicker">MS-MLPA · MRC Holland ME028-D1</div><h2>One deletion, two methylation patterns</h2><p>Select a row to compare Coriell family 1618 with a separate UPD control. '+cite('6, 8, 9')+'</p></div>'+
+ compareRows()+'<div class="keys"><span><i class="one"></i>1 copy</span><span><i></i>2 copies</span><span>Genomic order · spacing schematic</span></div>'+
+ '<div class="readouts"><div><small>Expected FR</small><small>Expected MR</small></div>'+study.map((r,i)=>'<div class="'+(i===selection?'selected':'')+'"><b>'+r.who+'</b><span>'+r.fr+'</span><span>'+r.mr+'</span></div>').join('')+'</div>'+
+ '<p class="footnote">FR = final ratio at the listed losses, or baseline for UPD. MR = methylation ratio. The archived '+sourceLink(controlURL+'#page=5','D1-03 control table')+' gives expected values, without individual measured traces. The current '+sourceLink(ifuURL+'#page=3','D1-06 instructions')+' govern interpretation.</p>';
+}
+function refSide(){
+ const c=study[selection];
+ return '<div class="kicker">'+(selection===2?'Comparator':'Family 1618')+' · '+c.id+'</div><div class="caseInfo" aria-live="polite"><h2>'+c.who+'</h2><div class="phenotype">'+c.label+'</div><div class="alleles"><b>178 nt · <i>SNRPN</i> exon 1</b>'+
+ (selection===2?origin('Mother A',1)+origin('Mother B',1):origin('Maternal',c.a)+origin('Paternal',c.b))+
+ '<small>'+(selection===2?'Both copies are maternal.':'Hatched segment = deleted target.')+'</small></div><h3>'+c.title+'</h3><p>'+c.message+'</p><p>'+c.counselling+' '+cite(selection===2?'1, 2, 8':'1, 2, 8, 9')+'</p></div><a class="next" href="#'+c.link+'">'+c.cta+icon('arrow')+'</a>';
+}
+function caseView(){
+ return '<div class="board"><div class="casePanel">'+refPanel()+'</div><aside>'+refSide()+'</aside></div>';
+}
+function overview(){
+ return '<div class="coverSummary"><div><b>Does MS-MLPA exclude every IC deletion?</b> No. Normal dosage at the assayed sites cannot exclude a loss that spares the probe targets. '+cite('3, 8')+'</div><div><strong>&gt;99%</strong><small>PWS diagnostic sensitivity</small></div><div><strong>Unreported</strong><small>IC deletion sensitivity by size</small></div></div>'+
+ '<div class="caseLinks"><button data-jump="compare">Family comparison</button><button data-jump="windows">Probe map</button><button data-jump="coordinates">Coordinates &amp; CSV</button><button data-jump="follow">Normal dosage</button></div>';
+}
+function familyNote(){
+ return '<div class="interpret"><div><span>2</span> AS-SRO</div><b>+</b><div><span>4</span> PWS-SRO</div><b>=</b><div><span>6</span> losses</div><p><b>The father and daughter retain both copies at 333 and 443 nt.</b> Requiring loss of all six PWS-SRO probes would miss this documented deletion pattern. The probe calls do not locate the breakpoints. '+cite('3, 6')+'</p></div>';
+}
+function pathway(){
+ return feature('Clinical interpretation · ME028-D1','What if dosage is normal?',
+ '<div class="flowhead">No copy-number loss detected at the assayed targets</div><div class="flowfork"><article><div class="tag">SNRPN MR 0.40–0.65</div><h3>Typical methylation</h3><p>Classical PWS is unlikely. If the phenotype or pedigree remains compelling, check specimen quality, possible mosaicism and differential diagnoses with the laboratory.</p></article>'+
+ '<article><div class="tag lost">SNRPN MR ≥0.85</div><h3>PWS methylation pattern</h3><p>Review the SNP array and assess parent of origin. Maternal heterodisomy may require informative markers in the child and both parents.</p></article></div>'+
+ '<div class="flowend"><b>Hypermethylation with biparental inheritance</b><p>Review the exact kit, individual FRs, family history and IC coverage. Discuss an independent, higher-resolution assay for IC deletions when indicated. Confirm a familial CNV before offering targeted testing to relatives. '+cite('1, 2, 3')+'</p></div>'+
+ '<p class="footnote">Use the median of the six SNRPN MRs after quality checks. MR ≤0.05 is unmethylated and requires a different evaluation. Other values outside the listed categories are ambiguous. Review discordant findings with the reporting laboratory. '+sourceLink(ifuURL+'#page=3','IFU thresholds')+'</p>');
+}
+function renderCases(){
+ const el=$('#compare');
+ if(!el)return;
+ el.innerHTML=caseView();
+ el.querySelector('[data-person="'+selection+'"]').focus({preventScroll:true});
+ // Keep the selected control visible when a long page changes height.
+ if(window.matchMedia('(max-width:780px)').matches && el.querySelector('aside').getBoundingClientRect().top>window.innerHeight*.85){
+    el.querySelector('.readouts').scrollIntoView({block:'start'});
+ }
 }
 function probeTable(){
  let rows=data.map((p,i)=>'<tr><td>'+p.region+'</td><td>'+p.nt+'</td><td>'+p.id+'</td><td>'+bounds(p)+'</td><td>'+p.kb+'</td><td>'+(i<8?fmt(gap(p,data[i+1])):'—')+'</td></tr>').join('');
@@ -629,7 +814,14 @@ function render(refocus=false){
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  const [panel,side,more]=({mechanism,inheritance,risk,coverage,results})[t](k);
  const open=[...document.querySelectorAll('details')].map(e=>e.open);
-  $('#lesson').innerHTML='<div class="grid"><section class="panel">'+panel+'</section>'+side+'</div><section class="extras">'+more+'</section>';
+ const isCoverage=t==='coverage';
+ const intro=isCoverage?overview()+'<div id="compare">'+caseView()+'</div>'+familyNote():'';
+ const layout='<div class="grid" id="windows"><section class="panel">'+panel+'</section>'+side+'</div>';
+ if(isCoverage&&refocus&&$('#windows')?.outerHTML){
+   $('#windows').outerHTML=layout;
+ }else{
+   $('#lesson').innerHTML=intro+layout+'<section class="extras">'+more+'</section>';
+ }
  if(refocus){
   document.querySelectorAll('details').forEach((e,i)=>e.open=open[i]);
   $('[data-choice="'+k+'"]').focus({preventScroll:true});
@@ -639,7 +831,24 @@ window.addEventListener('hashchange',()=>{render();$('nav').scrollIntoView({bloc
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.hasAttribute('data-choice')){state[active()]=Number(b.dataset.choice);render(true)}
- if(b.hasAttribute('data-source'))$('#refs').showModal();
+ if(b.hasAttribute('data-person')){
+   selection=Number(b.dataset.person);
+   renderCases();
+ }
+ if(b.hasAttribute('data-jump')){
+   const el=document.getElementById(b.dataset.jump);
+   el.setAttribute('tabindex','-1');
+   el.focus({preventScroll:true});
+   el.scrollIntoView({block:'start'});
+ }
+ if(b.hasAttribute('data-source')){
+   const ids=(b.dataset.source||'').split(',').map(Number);
+   const notes=$('#refs').querySelectorAll('li');
+   notes.forEach((li,i)=>li.classList.toggle('flash',ids.includes(i+1)));
+   $('#refs').showModal();
+   if(ids[0])notes[ids[0]-1].scrollIntoView({block:'center'});
+   else $('#refs').scrollTop=0;
+ }
  if(b.hasAttribute('data-close'))b.closest('dialog').close();
  if(b.id==='expand'){
   let k=state.mechanism;
@@ -653,7 +862,7 @@ document.querySelectorAll('dialog a').forEach(a=>{a.target='_blank';a.rel='noope
 let collapsed=[];
 window.addEventListener('beforeprint',()=>{
  collapsed=[...document.querySelectorAll('details:not([open])')];collapsed.forEach(d=>d.open=true);
- let note=document.createElement('p');note.id='paper';note.className='sub';note.textContent=$('nav a[aria-current]').textContent+' · '+$('[aria-pressed=true]').textContent;$('.panel').prepend(note);
+ let note=document.createElement('p');note.id='paper';note.className='sub';note.textContent=$('nav a[aria-current]').textContent+' · '+$('[data-choice][aria-pressed=true]').textContent;$('.panel').prepend(note);
  let refs=$('#refs ol').cloneNode(true);refs.id='bibliography';refs.className='sub';$('#lesson').append(refs);
 });
 window.addEventListener('afterprint',()=>{collapsed.forEach(d=>d.open=false);$('#paper')?.remove();$('#bibliography')?.remove()});
