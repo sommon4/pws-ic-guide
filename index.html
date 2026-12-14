@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A visual guide to imprinting centre deletions in Prader–Willi syndrome, family recurrence and MS-MLPA coverage.">
+<title>Imprinting centre deletions in PWS · Imprint</title>
+<style>
+:root{--ink:#142f37;--teal:#08685e;--soft:#e4f3ee;--muted:#50656b;--line:#dce5e3;--lav:#8256ae;--coral:#bc473c;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f9f8;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+.wrap{width:min(1140px,90%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap,.row,nav,.actions,.logo,button,a.next,.flag,footer{display:flex;align-items:center}
+header .wrap,.row,footer{justify-content:space-between}
+header .wrap{height:74px}
+.logo{font: bold 29px var(--serif);letter-spacing:-1px;gap:9px;color:var(--ink);text-decoration:none}
+.logo svg{width:32px;height:38px}
+.actions{gap:20px}
+button,a.next{font:600 14px/1.25 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;gap:9px;justify-content:center;color:var(--ink);border:0;background:none;cursor:pointer;padding:10px 6px;text-decoration:none}
+button:hover,a:hover{color:var(--teal)}
+.outline,.square{border:1px solid #cedad8;border-radius:9px;background:#fff;padding:10px 15px}
+.square{padding:8px}
+button:hover:not([aria-pressed=true]),.next:hover{background:#edf5f2}
+:focus-visible{outline:3px solid #377cd4;outline-offset:3px}
+svg{display:block}
+.ico{width:19px;height:19px;flex-shrink:0}
+.hero{position:relative;padding:46px 0 33px;isolation:isolate}
+#strand{width:35%;position:absolute;top:4%;bottom:0;right:-2%;height:96%;z-index:-1}
+h1,h2,h3,p{margin:0}
+h1,h2,.serif{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(38px,4.05vw,58px);line-height:1.14;letter-spacing:-.047em;margin:13px 0 12px}
+.hero p{font-size:17px;color:var(--muted);max-width:68%}
+.kicker{display:flex;align-items:center;color:var(--teal);font-size:11.5px;line-height:1.5;letter-spacing:1.7px;font-weight:700;gap:10px;text-transform:uppercase}
+.hero .kicker:before{content:"";height:2px;width:30px;background:#278477}
+nav{border-bottom:1px solid #ccd9d6;gap:clamp(16px,3vw,44px);margin-bottom:26px}
+nav a{color:var(--muted);padding:14px 5px 16px;display:flex;align-items:center;gap:9px;text-decoration:none;font-size:15px;font-weight:550;position:relative}
+nav a[aria-current]{color:var(--teal);font-weight:700}
+nav a[aria-current]:after{content:"";height:3px;background:var(--teal);border-radius:5px;position:absolute;inset:auto 0 -1px}
+.grid{display:grid;grid-template-columns:minmax(0,1.88fr) minmax(300px,1fr);gap:22px}
+.panel,aside,details{background:#fff;border-radius:19px;border:1px solid var(--line)}
+.panel,aside{padding:28px 30px}
+.panel{box-shadow:0 3px 8px #153c3203}
+h2{font-size:30px;line-height:1.2;letter-spacing:-.035em}
+h3{font-size:18px;line-height:1.35;letter-spacing:-.025em}
+.select{display:flex;gap:4px;border-radius:12px;background:#f0f4f3;padding:5px;margin:20px 0 0}
+.select button{border-radius:8px;flex:1;color:#486166;padding:12px 4px;font-weight:550}
+.select button[aria-pressed=true],.next{background:var(--teal);color:white}
+.select button[aria-pressed=true]{box-shadow:0 2px 4px #10444218}
+.select button:hover:not([aria-pressed=true]){background:#fff}
+aside{background:#e6f3ee;border:1px solid #d4e8e1;display:flex;flex-direction:column;align-items:flex-start}
+aside h2{margin:19px 0 14px;font-size:31px;color:#103e3b}
+aside p{color:#2e514e;font-size:16px;line-height:1.6;margin-bottom:14px}
+aside p:last-of-type{margin-bottom:23px}
+aside .kicker{gap:9px;letter-spacing:1.45px}
+aside .kicker svg{width:21px;height:21px}
+a.next{margin-top:auto;color:var(--teal);justify-content:space-between;width:100%;padding:17px 0 0;border-top:1px solid #bddad1;background:none;font-size:15px}
+a.next:hover{background:none;text-decoration:underline}
+.references{display:inline-block;color:var(--teal);padding:0 2px;font-size:11px;vertical-align:super}
+.map{margin:30px 0 22px}
+.chr{display:grid;grid-template-columns:107px 1fr 66px;align-items:center;gap:16px;position:relative;padding:19px 0}
+.chr+.chr{border-top:1px dashed #e3eae8;margin-top:4px}
+.name{font-weight:650;line-height:1.5;font-size:16px;color:#157a70}
+.mum .name{color:var(--lav)}
+.name small{font-size:13px;font-weight:400;color:var(--muted);display:block}
+.track{position:relative;padding:10px 0}
+.track svg{height:40px;width:100%;overflow:visible}
+.note{position:absolute;left:28%;top:-17px;font-size:12px;white-space:nowrap;transform:translateX(-50%);font-weight:600;color:#536769}
+.note:after{content:'';position:absolute;left:50%;top:100%;height:14px;border-left:1px solid currentColor}
+.note.lost{color:var(--coral)}
+.flag{justify-content:center;gap:6px;font-size:12px;font-weight:700;border-radius:20px;padding:4px 6px;background:#edf1f2;color:#526369}
+.flag:before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.flag.on{background:#dbf4e8;color:var(--teal)}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding:17px 0 0}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border:2px solid #254952;border-radius:3px;background:#e2e9e7}
+.legend i.gap{border:2px dashed #d6594b;background:#fff4f2}
+.legend small{margin-left:auto;font-size:12px}
+details{margin:14px 0;border-radius:13px;padding:0 24px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;font-weight:600;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary .ico{color:var(--teal)}
+summary:after{content:'+';font:24px/1 Arial;margin-left:auto;color:var(--teal)}
+details[open] summary:after{content:'−'}
+details p,.sub{color:var(--muted);margin-bottom:16px}
+details p:last-child{margin-bottom:22px}
+.extras{margin-top:23px}
+footer{gap:20px;border-top:1px solid var(--line);margin-top:36px;padding:23px 0 35px;color:#53676a;font-size:13px}
+footer button{padding:0;white-space:nowrap;color:var(--teal);font-size:13px}
+dialog{margin:auto;width:min(660px,94%);max-height:87dvh;border:0;padding:30px;border-radius:18px;color:var(--ink);box-shadow:0 20px 90px #07332d30}
+dialog::backdrop{background:#102f3977;backdrop-filter:blur(3px)}
+dialog li{margin:18px 0;padding-left:5px;color:var(--muted)}
+a{color:var(--teal);text-underline-offset:3px}
+#large{width:min(1080px,96%)}
+#large .map{margin:64px 0}
+#large .chr{padding:33px 0}
+#large .track svg{height:57px}
+#large .note:after{height:14px}
+#large .sub{margin:16px 0}
+.sub{font-size:14px;margin:11px 0}
+.tree{display:flex;flex-direction:column;align-items:center;margin:21px 0 6px}
+.person{display:flex;align-items:center;gap:12px;font-weight:600;line-height:1.4}
+.person span,.outcome span{display:block;color:var(--muted);font-size:13px;font-weight:400}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(90deg,#ad8cd3 50%,#f3ecfa 50%);border:2px solid #805ca5;flex:none}
+.avatar.male{border-radius:7px}
+.branch{width:2px;height:34px;background:#9cb6b0;position:relative;margin:5px 0}
+.branch span{position:absolute;left:9px;font-size:12px;color:var(--muted);top:8px;white-space:nowrap}
+.outcomes{display:flex;width:100%;gap:12px;position:relative;margin-top:16px}
+.outcomes:before{content:'';position:absolute;left:25%;right:25%;top:-21px;height:20px;border:2px solid #9cb6b0;border-bottom:0;border-radius:9px 9px 0 0}
+.outcome{flex:1;text-align:center;padding:12px 5px;background:#eff6f4;border-radius:12px;font-weight:600;font-size:15px}
+.outcome.warn{background:#fff0eb;color:#963c32}
+.outcome.carrier{background:#f3edfa;color:#71459a}
+.outcome strong{font:28px var(--serif);display:block}
+.risklist{display:grid;gap:10px;margin-top:18px}
+.risklist button{border:1px solid var(--line);border-radius:12px;justify-content:flex-start;padding:15px;text-align:left;gap:15px}
+.risklist button[aria-pressed=true]{background:#eaf6f1;border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.risklist b{font:30px var(--serif);color:var(--teal);min-width:78px;text-align:center}
+.risklist small{display:block;font-size:13px;font-weight:400;margin-top:4px;color:var(--muted)}
+.locus{position:relative;margin:56px 4% 39px;height:8px;background:#bcd3d2;border-radius:10px}
+.point{position:absolute;top:-9px;width:10px;height:26px;border-radius:4px;background:var(--teal);transform:translateX(-50%)}
+.point.hit{background:var(--coral)}
+.point span{font-size:12px;position:absolute;top:30px;left:50%;transform:translateX(-50%);color:var(--ink)}
+.loss{position:absolute;top:-18px;height:44px;border:1.5px dashed #c65442;background:#fff1edc9;border-radius:5px}
+.loss span{position:absolute;top:-26px;left:50%;transform:translateX(-50%);white-space:nowrap;color:var(--coral);font-size:13px;font-weight:600}
+.reading{background:#f4f7f6;border-radius:12px;padding:16px;font-size:14px}
+.reading p{margin:5px 0;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px;text-align:left}
+td,th{padding:9px 4px;border-bottom:1px solid var(--line)}
+@media(max-width:950px){
+.wrap{width:93%}.panel,aside{padding:22px}.grid{gap:14px;grid-template-columns:minmax(0,1.7fr) minmax(264px,1fr)}
+.chr{grid-template-columns:84px 1fr 56px;gap:9px}.name{font-size:15px}.name small{font-size:12px}.legend{gap:9px 15px}.select button{font-size:13px}
+.hero p{max-width:72%}#strand{width:29%}h1{font-size:4.2vw}
+}
+@media(max-width:780px){
+.grid{display:block}aside{margin-top:16px}.wrap{width:91%}
+.hero{padding:33px 0 19px}.hero p{font-size:15px;max-width:95%}h1{font-size:38px;max-width:76%}#strand{width:26%;height:65%}
+nav{gap:0;justify-content:space-between;margin-bottom:18px}nav a{font-size:14px;gap:6px}header .wrap{height:64px}
+}
+@media(max-width:600px){
+.logo{font-size:24px;gap:5px}.logo svg{width:26px}.actions{gap:9px}.actions button{font-size:13px;gap:6px}.outline{padding:8px 10px}.long{display:none}
+h1{font-size:clamp(30px,7.8vw,38px);max-width:85%;margin:10px 0}.hero{padding:26px 0 11px}#strand{width:34%;right:-4%;top:8%;opacity:.48}.hero p{max-width:100%;font-size:14px}.kicker{font-size:10px;letter-spacing:1.4px}
+nav a{flex-direction:column;font-size:12px;gap:7px;padding:14px 1px 12px}
+h2,aside h2{font-size:25px}.panel,aside,dialog{padding:18px 16px}.panel,aside{border-radius:15px}
+.select{margin-top:15px;gap:2px;padding:4px}.select button{font-size:12px;line-height:1.35;padding:9px 4px}
+.map{margin:18px 0}.chr{grid-template-columns:1fr auto;gap:4px;padding:10px 0 12px}.name small{display:inline;margin-left:7px}.flag{grid-column:2;grid-row:1;width:54px;font-size:11px}.track{grid-column:1/-1;margin-top:18px;padding:10px 0 0}.track svg{height:29px}.note{font-size:11px;top:-14px}.legend,.legend small{font-size:12px}.legend small{margin-left:0;width:100%}
+aside p,summary,details p{font-size:15px}details{padding:0 15px}summary{gap:9px}footer{align-items:start;font-size:12px}.risklist button{gap:9px;padding:12px 6px}.risklist b{font-size:24px;min-width:60px}.outcome{font-size:13px}.outcome span,td,th{font-size:12px}.point{width:7px}.point span{font-size:10px}.loss span{font-size:11px}#large .map{margin:24px 0}#large .track svg{height:36px}#large .chr{padding:14px 0}
+}
+@media print{
+body{background:white;font-size:11pt}.wrap{width:100%}header .actions,nav,button,.next,footer,dialog,.hero svg,.select,.panel .square,.references{display:none!important}.hero{padding:12px 0}.hero h1{font-size:25pt}.hero p{max-width:none}.grid{display:block}aside{margin-top:12px}aside,.panel,details{break-inside:avoid;padding:12px 18px}details summary{padding:5px 0}summary:after{display:none}.risklist button[aria-pressed=true]{display:flex!important}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#mechanism" aria-label="Imprint home"><svg viewBox="0 0 36 42" fill="none" stroke-linecap="round" stroke-width="3.5" aria-hidden="true"><path d="M3 11l9 8m-4-12 8 7m3 13 8 7m-4-12 9 8" stroke="#64b5a8" stroke-width="2.6"/><path d="M1 35C1 11 35 31 35 7M10 2c20 10-4 28 16 38" stroke="#09695e"/></svg>Imprint</a>
+<div class="actions"><button data-source><i data-i="book"></i>Sources</button><button class="outline" id="print"><i data-i="print"></i><span>Print<span class="long"> section</span></span></button></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<svg id="strand" viewBox="0 0 390 208" aria-hidden="true"></svg>
+<div class="kicker">Prader–Willi syndrome</div>
+<h1>Imprinting centre deletions in PWS</h1>
+<p>Explore how a small DNA deletion can pass through a family and what MLPA can detect.</p>
+</div>
+<nav aria-label="Guide sections">
+<a href="#mechanism"><i data-i="dna"></i>Mechanism</a>
+<a href="#inheritance"><i data-i="tree"></i><span><span class="long">Family </span>Inheritance</span></a>
+<a href="#risk"><i data-i="pie"></i><span>Recurrence<span class="long"> risk</span></span></a>
+<a href="#coverage"><i data-i="scope"></i><span>MLPA<span class="long"> coverage</span></span></a>
+</nav>
+<div id="lesson"></div>
+<footer><span>For education only. Discuss individual results with a clinical genetics team.</span><button data-source>References <i data-i="book"></i></button></footer>
+</main>
+<dialog id="refs" aria-labelledby="rt">
+<div class="row"><h2 id="rt">Sources &amp; further reading</h2><button class="square" aria-label="Close references" data-close><i data-i="x"></i></button></div>
+<ol>
+<li><a href="https://www.ncbi.nlm.nih.gov/books/NBK1330/">Driscoll, Miller &amp; Cassidy. Prader-Willi Syndrome.</a> GeneReviews, updated 19 February 2026. Mechanism, diagnostic pathway and <a href="https://www.ncbi.nlm.nih.gov/books/NBK1330/table/pws.T.risks_to_sibs_of_a_proband_with_pr_1/">Table 11 on sibling risk</a>.</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6777528/">Beygo et al. EMQN/ACGS best practice guidelines for PWS and Angelman syndrome.</a> European Journal of Human Genetics, 2019. Methylation sensitivity, ME028-C1 and parental testing.</li>
+<li><a href="https://www.mrcholland.com/products/38439/Product%20description%20ME028-D1%20Prader-Willi-Angelman-v06.pdf">MRC Holland. SALSA MLPA ME028-D1, document D1-06.</a> 16 January 2026. See pp. 5–8 for clinical validity, probe order, spacing and warnings. Check the <a href="https://www.mrcholland.com/product/ME028/">product page</a> for revisions.</li>
+<li><a href="https://doi.org/10.3389/fgene.2021.630650">Transmission of a novel imprinting center deletion through three generations.</a> Frontiers in Genetics, 2021. Family case report with a larger deletion involving several genes.</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6465664/">Analysis of the Prader–Willi syndrome imprinting center using droplet digital PCR and whole-exome sequencing.</a> Molecular Genetics &amp; Genomic Medicine, 2019. PWS critical interval and targeted dosage analysis.</li>
+</ol>
+<p class="sub">Evidence checked 14 December 2026. This educational guide uses schematic examples and contains no patient records.</p>
+</dialog>
+<dialog id="large" aria-labelledby="lt"><div class="row"><h2 id="lt">Chromosome 15 pair</h2><button class="square" aria-label="Close expanded diagram" data-close><i data-i="x"></i></button></div><div id="enlarged"></div></dialog>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const icons={
+book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14',
+print:'M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1',
+dna:'M4 3C4 14 20 10 20 21M20 3c0 11-16 7-16 18M6 7h12M6 17h12M5 4h14M5 20h14',
+tree:'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4',
+pie:'M10 3a9 9 0 1 0 11 11H10zM14 2v8h8a9 9 0 0 0-8-8z',
+scope:'M8 3h8m-7 0v7L3 20q0 1 1 1h16q1 0 1-1l-6-10V3M7 14h10',
+expand:'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5',
+arrow:'M3 12h17m-7-7 7 7-7 7',x:'M5 5l14 14M19 5 5 19',
+info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11v6M12 7v.5',
+bulb:'M9 17c0-3-4-4-4-8a7 7 0 1 1 14 0c0 4-4 5-4 8zM10 21h4'
+};
+function icon(id){return '<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"><path d="'+icons[id]+'"/></svg>'}
+document.querySelectorAll('[data-i]').forEach(el=>el.outerHTML=icon(el.dataset.i));
+function helix(){
+ let body='',rails=['',''];
+ const pt=(t,s)=>[10+370*t,143-78*t+Math.sin(t*8-1)*17+s*Math.sin(11.6*t-.85)*(31+17*t)];
+ for(let j=0;j<115;j++){
+  let x=(j*97.31)%385,y=(j*j*23.13)%184+10;
+  body+='<circle cx="'+x+'" cy="'+y+'" r="'+(j%7===1?2.4:1)+'" fill="#6faea0" opacity=".25"/>';
+ }
+ for(let i=0;i<=160;i++){
+  let t=i/160, a=pt(t,1), b=pt(t,-1);
+  if(i%4===0)body+='<path d="M'+a+' L'+b+'" stroke="#7fb7b0" opacity=".65" stroke-width="1.7"/>';
+  [a,b].forEach(([x,y],s)=>{
+   const c=s?'#9074b5':'#269584';
+   rails[s]+='<circle cx="'+x+'" cy="'+y+'" r="'+(i%4===0?3.7+1.7*Math.sin(t*11.6+s*3.14+1):1.35)+'" fill="'+c+'"/>';
+  });
+ }
+ $('#strand').innerHTML='<defs><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".3" stop-color="white"/><stop offset=".84" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask></defs><g mask="url(#mask)" opacity=".88">'+body+rails.join('')+'</g>';
+}
+helix();
+const sections=['mechanism','inheritance','risk','coverage'];
+const state={mechanism:1,inheritance:0,risk:0,coverage:0};
+const cite=nums=>'<button class="references" data-source aria-label="See references '+nums+'">['+nums+']</button>';
+const extra=(title,copy)=>'<details><summary>'+icon('info')+title+'</summary>'+copy+'</details>';
+const choices=(items,k,label)=>'<div class="select" role="group" aria-label="'+label+'">'+items.map((s,i)=>'<button data-choice="'+i+'" aria-pressed="'+(i===k)+'">'+s+'</button>').join('')+'</div>';
+function aside(title,copy,next,label,tag='Key takeaway'){
+ return '<aside><div class="kicker">'+icon('bulb')+tag+'</div><div aria-live="polite"><h2>'+title+'</h2>'+copy+'</div><a class="next" href="#'+next+'">'+label+icon('arrow')+'</a></aside>';
+}
+function chromosome(maternal,deleted,size){
+ const id=size+(maternal?'m':'p'),c=maternal?['#f0e7fb','#c9afe8','#a27ccc','#8256a7']:['#ddf5ed','#93d8c9','#44ac9a','#16796f'];
+ const path='M17 5H47Q56 5 63 14Q68 20 73 14Q79 5 89 5H462A15 15 0 0 1 462 35H89Q79 35 73 26Q68 20 63 26Q56 35 47 35H17A15 15 0 0 1 17 5Z';
+ const bands=[[0,1],[17,2],[35,1],[49,0],[74,2],[86,1],[98,2],[116,1],[151,1],[161,2],[183,0],[193,1],[218,2],[228,1],[249,0],[264,2],[289,1],[315,2],[322,0],[336,1],[350,2],[375,1],[391,0],[410,1],[428,2],[443,1],[458,2],[480,1]];
+ let bars=bands.slice(0,-1).map(([x,j],i)=>'<rect x="'+x+'" width="'+(bands[i+1][0]-x)+'" height="40" fill="'+c[j]+'"/>').join('');
+ let name=maternal?'Maternal':'Paternal',on=!maternal&&!deleted;
+ return '<div class="chr '+(maternal?'mum':'')+'"><div class="name">'+name+'<small>From '+(maternal?'mother':'father')+'</small></div><div class="track"><div class="note '+(deleted?'lost':'')+'">'+(deleted?'IC deleted':'IC intact')+'</div><svg viewBox="0 0 480 40" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="'+id+'"><path d="'+path+'"/></clipPath></defs><g clip-path="url(#'+id+')">'+bars+'</g><path d="'+path+'" fill="none" stroke="'+c[3]+'" stroke-opacity=".6"/><rect x="119" y="1" width="31" height="38" rx="4" '+(deleted?'fill="#fff5f1" stroke="#d85548" stroke-dasharray="4 3"':'fill="'+c[3]+'" stroke="#254952"')+' stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div><span class="flag '+(on?'on':'')+'">'+(on?'ON':'OFF')+'</span></div>';
+}
+function map(k,size='s'){
+ return '<div class="map">'+chromosome(true,k===2,size)+chromosome(false,k===1,size)+'</div><div class="legend"><span><i></i>Imprinting centre (IC)</span><span><i class="gap"></i>Deleted IC</span><small>Schematic · not to scale</small></div>';
+}
+const mechText=[
+ ['Typical imprinting','We inherit one chromosome 15 from each parent. For a group of genes in 15q11.2–q13, the maternal copy is normally silent.','The paternal imprinting centre helps keep the paternal copies active. They provide the gene activity needed to prevent PWS.'],
+ ['Why PWS occurs','The imprinting centre (IC) helps switch on a group of genes on the chromosome 15 inherited from the father.','When the paternal IC is deleted, these genes stay silent. The maternal copies are already silent, so <b>neither copy provides the required gene activity.</b>'],
+ ['An unaffected carrier','The deletion is on the chromosome inherited from the mother. The child’s intact paternal copy still supplies the required gene activity.','A child can carry this isolated PWS-IC deletion without having PWS. The effect in the next generation depends on which parent passes it on.']
+];
+function mechanism(k){
+ const [title,a,b]=mechText[k];
+ return ['<div class="row"><h2>Chromosome 15 pair</h2><button class="square" aria-label="Expand chromosome diagram" id="expand">'+icon('expand')+'</button></div>'+choices(['Typical imprinting','Paternal IC deletion','Maternal IC deletion'],k,'Compare imprinting patterns')+map(k),
+ aside(title,'<p>'+a+'</p><p>'+b+' '+cite('1, 2')+'</p>','inheritance','Explore family inheritance'),
+ extra('What do ON and OFF mean?','<p>ON means the PWS-related genes on that copy are active. OFF means they are silent. These labels refer only to the group of genes normally expressed from the paternal chromosome. Other genes on chromosome 15 can still work.</p><p>Imprinting is a parent-specific pattern of gene activity. DNA methylation is one of the chemical marks used to read this pattern. At the usual SNRPN test sites, the maternal copy is methylated and the paternal copy is unmethylated. A deleted site has no DNA left to measure on that copy. '+cite('1, 2')+'</p>')+
+ extra('Where is the imprinting centre?','<p>The PWS part of the IC includes the promoter and first exon of <i>SNURF–SNRPN</i> at 15q11.2. The classic shortest region of overlap (PWS-SRO) is about 4.3 kb of DNA shared by reported deletions. It is drawn much larger here for clarity. The nearby Angelman syndrome control region is distinct. '+cite('1, 5')+'</p><p>A small IC deletion can silence genes whose DNA is still present. A typical large paternal deletion removes many genes directly. An epimutation changes the imprint without a detectable IC deletion. These different causes can produce a similar PWS methylation result.</p>')];
+}
+function inheritance(k){
+ let parent=k?'Mother':'Father';
+ let tree='<div class="tree"><div class="person"><i class="avatar"></i><div>Grandmother<span>Unaffected carrier</span></div></div><div class="branch"><span>Passes on deletion</span></div><div class="person"><i class="avatar '+(k?'':'male')+'"></i><div>'+parent+'<span>Unaffected carrier</span></div></div><div class="branch"></div><div class="outcomes"><div class="outcome '+(k?'carrier':'warn')+'"><strong>50%</strong>'+(k?'Unaffected carrier':'Child with PWS')+'<span>Inherits deletion</span></div><div class="outcome"><strong>50%</strong>No familial deletion<span>Does not inherit it</span></div></div></div>';
+ return ['<h2>Three generations</h2>'+choices(['Carrier father','Carrier mother'],k,'Parent who carries the deletion')+tree+'<p class="sub">Two possible outcomes per pregnancy. Only the carrier line is shown.</p>',
+ aside(k?'A silent transmission':'Why a generation can be skipped',k?'<p>A daughter who inherits the deletion from her mother can be an unaffected carrier. If she passes it on, it is again on the child’s maternal copy.</p><p>A son who inherits it can later pass it on as a father. That is when a child could develop PWS. '+cite('1, 4')+'</p>':'<p>The father inherited the deletion from his mother. His own paternal copy works, so he does not have PWS.</p><p>When he passes the same deletion to a child, it is now on the child’s <b>paternal copy</b>. The child lacks an active set of PWS genes. '+cite('1, 4')+'</p>','risk','Compare recurrence risks'),
+ extra('How does the imprint change between generations?','<p>During egg and sperm formation, imprinting marks normally reset according to the transmitting parent. A physical deletion remains in the DNA. Without the PWS-IC, the chromosome cannot reliably establish or maintain the paternal pattern of activity. A child of either sex can be affected. '+cite('1, 5')+'</p><p>The illustration assumes an isolated pathogenic PWS-IC deletion in a non-mosaic carrier, with an unaffected non-carrier partner. Larger deletions can involve other genes and need separate interpretation.</p>')+
+ extra('Has this been seen in a family?','<p>In a 2021 case report, testing identified the same roughly 550 kb deletion in an unaffected paternal grandmother, an unaffected father and a child with PWS. It also included <i>SNORD116</i> and other genes. MS-MLPA detected the loss. This family illustrates transmission but cannot tell us how sensitive the test is for very small deletions. '+cite('4')+'</p>')];
+}
+const risks=[
+ ['50%','Father carries the deletion','Confirmed non-mosaic carrier','One chance in two','The father has two copies of chromosome 15. One carries the pathogenic PWS-IC deletion. Each child has a one-in-two chance of receiving that copy from him and developing PWS.','The chance is the same for each pregnancy, regardless of the child’s sex or earlier outcomes.'],
+ ['&lt;1%','De novo IC deletion','New in the child after family evaluation','Low residual risk','The child’s deletion appears to be new. A blood test in the father that can detect this deletion found no evidence that he carries it.','Rarely, some sperm may carry the deletion even when it is absent from blood. This is called germline mosaicism. Known or suspected mosaicism requires individual assessment.'],
+ ['&lt;1%','Epimutation','Imprinting error without an IC deletion','A different mechanism','The paternal chromosome carries a maternal-like imprint. The family work-up supports an isolated epimutation with no underlying IC deletion.','The usual sibling recurrence risk is low. An abnormal methylation result alone cannot establish that this is the cause.'],
+ ['?','Cause still uncertain','Father untested or mechanism unresolved','More information needed','PWS methylation alone does not determine recurrence. If the child has a confirmed IC deletion, test the father specifically for that deletion.','If no deletion was seen, check test coverage and resolve maternal uniparental disomy versus an imprinting defect. Do not assign a 50% or low risk from methylation alone.']
+];
+function risk(k){
+ const r=risks[k];
+ return ['<h2>Chance of PWS in a sibling</h2><p class="sub">Select a family finding to see what it means for each pregnancy.</p><div class="risklist">'+risks.map(([n,t,d],i)=>'<button data-choice="'+i+'" aria-pressed="'+(i===k)+'"><b>'+n+'</b><span>'+t+'<small>'+d+'</small></span></button>').join('')+'</div>',
+ aside(r[3],'<p>'+r[4]+'</p><p>'+r[5]+' '+cite('1, 2')+'</p>','coverage','Check MLPA coverage','Risk explained'),
+ extra('Why test an unaffected father?','<p>About half of PWS-IC deletions in affected individuals are inherited from their father. The other half arise de novo. This proportion describes families with a confirmed IC deletion. The 50% recurrence risk applies specifically to pregnancies of a confirmed non-mosaic carrier father. '+cite('1')+'</p><p>If the father is a carrier, genetic counselling and targeted testing can also be offered to his siblings and other relatives at risk. A known familial deletion can guide reproductive testing discussions.</p>')+
+ extra('How does this compare with more common causes of PWS?','<p>For a typical new paternal 15q11.2–q13 deletion or de novo maternal uniparental disomy, sibling recurrence is usually below 1% after appropriate evaluation. Parental chromosome rearrangements or mosaicism can change these estimates. '+cite('1')+'</p>')];
+}
+const probes=[['11181-L13997','0.1'],['04106-L13905','0.3'],['04104-L04294','0.3'],['20687-L31784','0.5'],['22586-L31906','0.7'],['22587-L31786','11.3 to exon 3']];
+const examples=[
+ ['Multiple probes',3,94,'A clear dosage change','A deletion spanning all six targets should reduce the copy number at all six. With the PWS methylation pattern and intact flanking targets, a focal IC loss is likely. Confirm the finding independently.'],
+ ['One probe',49,12,'One signal needs confirmation','A single low signal may reflect a small deletion or a DNA sequence variant that affects probe binding. Confirm with another validated method before calling a deletion.'],
+ ['Between probes',64,16,'No direct dosage signal','This hypothetical deletion leaves every probe target intact. The dosage results could look normal. Whether this particular change affects imprinting is unknown.']
+];
+function coverage(k){
+ const [name,x,w,head,explain]=examples[k];
+ let locus='<div class="locus"><div class="loss" style="left:'+x+'%;width:'+w+'%"><span>Deletion</span></div>'+[6,15,30,43,55,93].map((v,i)=>'<div class="point '+(v>x&&v<x+w?'hit':'')+'" style="left:'+v+'%"><span>'+['250','178','190','142','333','443'][i]+'</span></div>').join('')+'</div>';
+ return ['<h2>What can MS-MLPA see?</h2><p class="sub">ME028-D1 · Six probes in the PWS shortest region of overlap (PWS-SRO)</p>'+choices(examples.map(e=>e[0]),k,'Illustrative deletion')+locus+'<p class="sub">Probe lengths in nucleotides, shown in genomic order. Spacing is schematic.</p><div class="reading" aria-live="polite"><b>'+head+'</b><p>'+explain+' '+cite('3')+'</p></div>',
+ aside('Two different questions','<p><b>Can it detect PWS?</b><br>DNA methylation testing identifies more than 99% of people with PWS. '+cite('2, 3')+'</p><p><b>Can it find every IC deletion?</b><br>The kit targets the classic PWS-IC interval. The cited studies and kit documentation give no separate validated sensitivity for all IC deletion sizes. '+cite('1, 3')+'</p>','mechanism','Return to the mechanism','Detection rate'),
+ extra('Could a known PWS-IC deletion be missed?','<p><b>Coverage has gaps.</b> A deletion spanning the classic PWS-SRO would be expected to remove probe targets. A small loss between targets or beyond the outer probes may escape direct dosage detection. If it disrupts imprinting, methylation at retained sites may still flag PWS.</p><p><b>What is documented?</b> The sources reviewed here did not establish a recurrent pathogenic PWS-IC interval systematically missed by ME028-D1 or a confirmed classic PWS-IC deletion missed by this version. The between-probe example illustrates a technical possibility. It does not show a known disease-causing deletion.</p><p>The manufacturer lists small <i>PWRN2</i> deletions as outside ME028 detection. That is a different locus from the classic PWS-IC. '+cite('1, 3, 5')+'</p>')+
+ extra('How do standard MLPA and MS-MLPA differ?','<p>Conventional MLPA (multiplex ligation-dependent probe amplification) measures DNA copy number at the sites included in the kit. It can find an IC deletion only when relevant probes are affected. It cannot assess imprinting by itself.</p><p>Methylation-specific MLPA (MS-MLPA) also measures methylation at selected sites. The ME028-D1 kit combines both readouts. A methylation-only PCR result cannot show whether an IC deletion is present. '+cite('1, 2, 3')+'</p>')+
+ extra('Which regions and probes are covered?','<p>ME028-D1 labels six <i>SNRPN</i> / SNURF:TSS-DMR targets within the PWS-SRO. The upstream Angelman region has two separate probes. The 2019 guidelines describe the older C1 version. D1 added two methylation-specific <i>SNRPN</i> probes. Check the actual kit and report. '+cite('2, 3')+'</p><table><thead><tr><th>Length (nt)</th><th>Probe ID</th><th>To next probe (kb)</th></tr></thead><tbody>'+probes.map(([id,d],i)=>'<tr><td>'+[250,178,190,142,333,443][i]+'</td><td>'+id+'</td><td>'+d+'</td></tr>').join('')+'</tbody></table><p>Rounded distances from the manufacturer’s D1-06 table include about 0.7 kb between the 333 and 443 nt probes. These are probe spacings, not precise uncovered lengths or clinical detection thresholds. The upstream AS-SRO probe is about 33.8 kb from the first PWS-SRO probe. For a specific family, ask the laboratory to compare the exact deletion boundaries with its probe targets on the same genome build.</p>')+
+ extra('What if PWS methylation is present but dosage looks normal?','<p><b>1. Review the report.</b> Confirm that methylation and dosage were both assessed. Review the kit version, IC coverage, isolated low signals and any evidence of mosaicism with the laboratory.</p><p><b>2. Establish parental origin.</b> GeneReviews recommends DNA methylation and an oligo-SNP array as first-tier tests. A SNP array may show isodisomy but can miss pure heterodisomy. If unresolved, compare DNA markers in the child and parents to distinguish two maternal copies of chromosome 15 (maternal UPD) from an imprinting defect. '+cite('1, 2')+'</p><p><b>3. Resolve the imprinting defect.</b> With biparental inheritance and residual concern, especially in a recurrent family, discuss higher-resolution IC deletion analysis with the laboratory. Options include targeted copy-number testing or a validated sequencing assay that can detect small deletions in this region. If a deletion is confirmed, test the father for the same change before estimating recurrence. '+cite('1, 5')+'</p>')];
+}
+function active(){let t=location.hash.slice(1);return sections.includes(t)?t:'mechanism'}
+function render(refocus=false){
+ let t=active(),k=state[t];
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ const [panel,side,more]=({mechanism,inheritance,risk,coverage})[t](k);
+ if(refocus){
+  const open=[...document.querySelectorAll('details')].map(e=>e.open);
+  $('#lesson').innerHTML='<div class="grid"><section class="panel">'+panel+'</section>'+side+'</div><section class="extras">'+more+'</section>';
+  document.querySelectorAll('details').forEach((e,i)=>e.open=open[i]);
+  $('[data-choice="'+k+'"]').focus({preventScroll:true});
+ }else $('#lesson').innerHTML='<div class="grid"><section class="panel">'+panel+'</section>'+side+'</div><section class="extras">'+more+'</section>';
+}
+window.addEventListener('hashchange',()=>{render();$('nav').scrollIntoView({block:'nearest'});if(window.scrollY>$('nav').offsetTop)window.scrollTo(0,$('nav').offsetTop)});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-choice')){state[active()]=Number(b.dataset.choice);render(true)}
+ if(b.hasAttribute('data-source'))$('#refs').showModal();
+ if(b.hasAttribute('data-close'))b.closest('dialog').close();
+ if(b.id==='expand'){
+  let k=state.mechanism;
+  $('#enlarged').innerHTML=map(k,'b')+'<h3>'+mechText[k][0]+'</h3><p class="sub">'+mechText[k][1]+' '+mechText[k][2]+'</p>';
+  $('#large').showModal();
+ }
+ if(b.id==='print')window.print();
+});
+document.querySelectorAll('dialog a').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+let collapsed=[];
+window.addEventListener('beforeprint',()=>{
+ collapsed=[...document.querySelectorAll('details:not([open])')];collapsed.forEach(d=>d.open=true);
+ let note=document.createElement('p');note.id='paper';note.className='sub';note.textContent=$('nav a[aria-current]').textContent+' · '+$('[aria-pressed=true]').textContent;$('.panel').prepend(note);
+ let refs=$('#refs ol').cloneNode(true);refs.id='bibliography';refs.className='sub';$('#lesson').append(refs);
+});
+window.addEventListener('afterprint',()=>{collapsed.forEach(d=>d.open=false);$('#paper')?.remove();$('#bibliography')?.remove()});
+render();
+</script>
+</body>
+</html>
