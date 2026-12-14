@@ -11,9 +11,11 @@ Open index.html in a modern browser, or serve the repository root with GitHub Pa
 - [Recurrence risk](https://sommon4.github.io/pws-ic-guide/#risk)
 - [MLPA coverage](https://sommon4.github.io/pws-ic-guide/#coverage)
 
+- [MS-MLPA results and follow-up](https://sommon4.github.io/pws-ic-guide/#results)
+
 ## Scope
 
-Educational illustrations only. The family model assumes an isolated pathogenic PWS-IC deletion in a non-mosaic carrier. The probe map shows illustrative overlaps, with approximate distances listed separately. It cannot predict pathogenicity, diagnose a patient or exclude a deletion from genomic coordinates. Verify the actual kit version and the reporting laboratory's validation.
+Educational illustrations only. The family model assumes an isolated pathogenic PWS-IC deletion in a non-mosaic carrier. The probe map uses the published partial targets from the [MRC Holland ME028 D1-V04 workbook](https://www.mrcholland.com/products/36921/Probe%20sequences%20ME028%20D1-V04.xlsx), rows 36–44, on hg18. Distances between inclusive windows are calculated as next start minus current end minus one. These are not validated blind spots. The app distinguishes positive-sample descriptions from idealised MS-MLPA ratios. It cannot predict pathogenicity, diagnose a patient or exclude a deletion from genomic coordinates. Verify the actual kit version and the reporting laboratory's validation.
 
 Evidence checked 14 December 2026 against GeneReviews, EMQN/ACGS guidance, MRC Holland ME028-D1 document D1-06 and publications linked in the app.
 
@@ -22,5 +24,5 @@ Evidence checked 14 December 2026 against GeneReviews, EMQN/ACGS guidance, MRC H
 1. Compare the three chromosome states. Paternal gene activity should be OFF only for the paternal deletion. Check the enlarged diagram and Escape.
 2. Switch carrier parent. Inheritance stays at 50% while the outcome of inheriting the deletion changes.
 3. Review all four recurrence scenarios, including the unresolved case.
-4. Check the probe diagrams for six, one and zero overlaps. Verify that the between-probe example has no assigned pathogenicity.
+4. Select each of the six PWS-SRO probes. Compare with the workbook and CSV. The 333 and 443 nt partial targets have 620 intervening bases. Check all five FR/MR examples and the follow-up recommendations.
 5. Check section links, keyboard access, sources, narrow screens and print preview.
